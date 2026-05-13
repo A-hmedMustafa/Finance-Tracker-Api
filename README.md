@@ -130,7 +130,7 @@ dotnet ef database update
 
 When running in development, the interactive API explorer is available at:
 
-- **Scalar UI** → `https://localhost:{port}/scalar`
+- **Scalar UI** → `https://localhost:{7077}/scalar`
 
 ---
 
